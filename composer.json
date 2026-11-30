@@ -1,7 +1,7 @@
 {
     "name": "apiverve/imagetopdf",
     "description": "Image to PDF combines up to 20 images, uploaded or fetched from URLs, into one PDF with one image per page, and returns a download link valid for 2 days. Pages can match each image or be A4, Letter or Legal with a margin, and multi-page TIFF scans and animated GIFs become one page per frame.",
-    "version": "1.2.6",
+    "version": "1.2.7",
     "type": "library",
     "license": "MIT",
     "authors": [
