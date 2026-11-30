@@ -52,7 +52,7 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [image] - An image file (upload one or more as multipart files, up to 20), base64 image data, or a public image URL
-/// * [urls] - A JSON array of public image URLs, added in order after image. Up to 20 images per call in all
+/// * [urls] - A JSON array of public image URLs, added in order after image; a comma- or newline-separated list also works. Up to 20 images per call in all
 /// * [pageSize] - Page size: fit makes each page the size of its image; a4, letter and legal fit the image inside the margins
 /// * [orientation] - Page orientation for a4, letter and legal; auto turns each page to match its image. Ignored for fit
 /// * [margin] - Margin around each image in millimetres, from 0 to 50 [min: 0, max: 50]
