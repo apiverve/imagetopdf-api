@@ -17,7 +17,7 @@ namespace APIVerve.API.ImagetoPDF
         public string Image { get; set; }
 
         /// <summary>
-        /// A JSON array of public image URLs, added in order after image. Up to 20 images per call in all
+        /// A JSON array of public image URLs, added in order after image; a comma- or newline-separated list also works. Up to 20 images per call in all
         /// </summary>
         [JsonProperty("urls")]
         public List<string>? Urls { get; set; }
