@@ -32,8 +32,9 @@ paths:
             type: string
           required: false
           description: >-
-            A JSON array of public image URLs, added in order after image. Up to
-            20 images per call in all
+            A JSON array of public image URLs, added in order after image; a
+            comma- or newline-separated list also works. Up to 20 images per
+            call in all
         - name: pageSize
           in: query
           schema:
