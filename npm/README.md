@@ -67,7 +67,7 @@ Pass additional parameters via `options.fields`:
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `urls` | array | A JSON array of public image URLs, added in order after image. Up to 20 images per call in all |
+| `urls` | array | A JSON array of public image URLs, added in order after image; a comma- or newline-separated list also works. Up to 20 images per call in all |
 | `pageSize` | string | Page size: fit makes each page the size of its image; a4, letter and legal fit the image inside the margins |
 | `orientation` | string | Page orientation for a4, letter and legal; auto turns each page to match its image. Ignored for fit |
 | `margin` | number | Margin around each image in millimetres, from 0 to 50 |
